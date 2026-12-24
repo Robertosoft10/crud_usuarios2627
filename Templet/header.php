@@ -50,7 +50,7 @@ include_once __DIR__. '/../Config/protege.php';
                                 <div class="sb-nav-link-icon"><i class="fas fa-user" id="link-pagina"></i></div>
                                 Usuários
                             </a>
-                            <a class="nav-link" href="#" id="link-pagina">
+                            <a class="nav-link" href="../Database/backup.php" id="link-pagina">
                                 <div class="sb-nav-link-icon"><i class="fas fa-database" id="link-pagina"></i></div>
                                 Backup
                             </a>

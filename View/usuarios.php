@@ -47,6 +47,12 @@ include_once __DIR__. '/../Templet/header.php';
                             </div>
                             <?php unset($_SESSION['usuarioLogado']); } ?>
                             <!-- fim alert-->
+                             <!-- fim alert-->
+                              <?php if(isset($_SESSION['backup'])) { ?>
+                              <div class="alert alert-success" role="alert">
+                           <?=  $_SESSION['backup'] ;?>
+                            </div>
+                            <?php unset($_SESSION['backup']); } ?>
                         <div class="border rounded-3 overflow-auto">
                                 <table class="table table-hover">
                                 <thead>
