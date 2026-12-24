@@ -1,0 +1,68 @@
+#nome-sistema{
+    width: 100%;
+    text-align: center;
+}
+.cl-login09__sub{
+    font-size: 20pt;
+}
+#link-index{
+    text-decoration: none;
+    font-size: 12pt;
+    color: #000000;
+}
+
+#btn-login{
+width: 100%;
+ font-size: 12pt;
+}
+
+#novo-usuario{
+   text-align: right;
+}
+#btn-tabela{
+    text-align: right;
+}
+#link-pagina{
+    color: #ffffff;
+}
+
+/* Fundo do modal */
+.modal{
+    margin-left: 30%;
+    margin-right: 30%;
+    width: 45%;
+    text-align: center;
+    margin-top: 18%;
+}
+
+#texto-modal{
+    font-size: 13pt;
+}
+/* Animação */
+@keyframes aparecer {
+    from {
+        transform: translateY(-30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Ícone */
+.icone {
+    background: #ffe5e5;
+    color: #dc3545;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    font-size: 35px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
